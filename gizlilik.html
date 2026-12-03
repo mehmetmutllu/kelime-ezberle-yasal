@@ -33,7 +33,7 @@
 
 
   <h1>Gizlilik Politikası</h1>
-  <p class="yasal-tarih">Son güncelleme: 24 Kasım 2026</p>
+  <p class="yasal-tarih">Son güncelleme: 3 Aralık 2026</p>
 
   <div class="yasal-kutu">
     <p><strong>Kısaca:</strong> Kaktus'u <strong>hesap açmadan</strong> kullanabilirsin.
@@ -111,8 +111,17 @@
     (<a href="#yurt-disi">§9</a>).</li>
     <li>Uygulama üzerinden hesabındaki verilere yalnızca <strong>sen</strong> erişebilirsin: sunucu
     kuralları, bir hesabın verisini yalnızca o hesapla giriş yapmış kişinin okuyup yazmasına izin verir.
-    Geliştirici ise sunucu tarafındaki yetkisiyle verilerine yalnızca senin talebin (ör. silme,
-    düzeltme) ya da teknik bir sorunun çözümü için gerektiğinde bakar. Tüm bağlantılar şifrelidir (HTTPS).</li>
+    Geliştirici, yalnızca kendi Google hesabıyla girebildiği bir <strong>yönetim ekranında</strong> hesabının
+    özet bilgilerini görebilir: adın, e-postan, giriş yöntemin, hesabının açılış ve son giriş tarihi, kullandığın
+    platform, seviyen, serin, biten ders, kelime ve diyalog sayın, Kendi Kelimelerim'deki kelime sayısı, XP
+    toplamın ve Premium durumun. Bunları destek taleplerini yanıtlamak, sana Premium hediye etmek, kötüye
+    kullanımı fark etmek ve uygulamanın nasıl kullanıldığını anlayıp iyileştirmek için görür. Cevap geçmişinin
+    ayrıntısına ve Kendi Kelimelerim'in içeriğine bu ekrandan bakılmaz. Ekran bu bilgileri Cloudflare üzerinden
+    Firebase ve RevenueCat'ten okur (<a href="#yurt-disi">§9</a>); bilgiler geliştiricinin telefonunda saklanmaz
+    ve başkalarıyla paylaşılmaz. Tüm bağlantılar şifrelidir (HTTPS).</li>
+    <li>Yönetim ekranında ayrıca uygulamanın toplam indirme, silme ve gelir sayıları (kişiye bağlı olmayan
+    toplamlar) ile App Store ve Google Play'deki <strong>herkese açık yorumlar ve puanlar</strong>, mağazanın
+    gösterdiği yazar adıyla birlikte okunur. Bu yorumlar uygulamayı iyileştirmek için okunur.</li>
   </ul>
 
   <h3>Ne için kullanılmaz?</h3>
@@ -146,6 +155,8 @@
     IP adresini iletir. Adın ve e-postan RevenueCat'e gönderilmez.</li>
     <li><strong>Hesap açmasan da:</strong> mobil uygulama, fiyat ve teklifleri göstermek için
     RevenueCat'e rastgele üretilmiş anonim bir kimlik, cihaz bilgisi ve IP adresi iletir.</li>
+    <li><strong>Hediye Premium:</strong> geliştirici sana belirli bir süre için Premium hediye edebilir.
+    Bunun için RevenueCat'e yalnızca kullanıcı kimliğin ve hediyenin süresi iletilir.</li>
     <li><strong>Ne için:</strong> yalnızca Premium'u açmak, yenilemeyi/iptali izlemek ve
     "Geri yükle" özelliği için. Reklam veya profil çıkarma amacıyla kullanılmaz.</li>
     <li>Premium aboneler reklam görmez; bu durumda <a href="#reklamlar">§4</a>'teki reklam
@@ -298,12 +309,12 @@
     <tr><td><strong>Google Firebase</strong> (Authentication + Cloud Firestore) — Google LLC / Google Ireland Ltd.</td><td>Giriş, hesabındaki verilerin yedeği, gönderdiğin hata bildirimleri kimliksiz Kelime Seviyem test kayıtları ve "Bizi nereden duydun?" cevapları</td><td>Firestore: Frankfurt (Almanya). Giriş kayıtları: ABD dahil Google sunucuları</td></tr>
     <tr><td><strong>Apple ile giriş</strong> — Apple Inc.</td><td>Apple hesabınla giriş</td><td>Apple sunucuları</td></tr>
     <tr><td><strong>Google ile giriş</strong> — Google LLC</td><td>Google hesabınla giriş</td><td>Google sunucuları</td></tr>
-    <tr><td><strong>RevenueCat</strong> — RevenueCat, Inc.</td><td>Premium aboneliğin doğrulanması</td><td>ABD</td></tr>
+    <tr><td><strong>RevenueCat</strong> — RevenueCat, Inc.</td><td>Premium aboneliğin doğrulanması; hediye Premium</td><td>ABD</td></tr>
     <tr><td><strong>App Store / Google Play</strong> — Apple Inc. / Google LLC</td><td>Premium ödemesi</td><td>Apple / Google sunucuları</td></tr>
     <tr><td><strong>Google AdMob</strong> — Google LLC / Google Ireland Ltd.</td><td>Reklam gösterimi (yalnız ücretsiz kullanıcılarda)</td><td>Google sunucuları</td></tr>
     <tr><td><strong>Liftoff Monetize</strong> — Liftoff Mobile, Inc. (Vungle)</td><td>AdMob üzerinden reklam gösterimi (yalnız ücretsiz kullanıcılarda)</td><td>ABD dahil Liftoff sunucuları</td></tr>
     <tr><td><strong>Unity Ads</strong> — Unity Technologies</td><td>AdMob üzerinden reklam gösterimi (yalnız ücretsiz kullanıcılarda)</td><td>ABD dahil Unity sunucuları</td></tr>
-    <tr><td><strong>Cloudflare</strong> — Cloudflare, Inc.</td><td>Web sayfalarının barındırılması; hesap silmede Android aboneliğinin iptal edilmesi</td><td>Cloudflare sunucuları</td></tr>
+    <tr><td><strong>Cloudflare</strong> — Cloudflare, Inc.</td><td>Web sayfalarının barındırılması; hesap silmede Android aboneliğinin iptal edilmesi; geliştiricinin yönetim ekranı (hesap özet bilgilerinin geliştiriciye gösterilmesi, hediye Premium)</td><td>Cloudflare sunucuları</td></tr>
   </table>
   </div>
   <p>Kullandığımız yazı tipi (Nunito) ve simge seti (Remix Icon) uygulamanın içine gömülüdür;
