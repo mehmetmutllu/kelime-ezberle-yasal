@@ -28,7 +28,7 @@
   </div>
 
   <h1>Política de privacidade</h1>
-  <p class="yasal-tarih">Última atualização: 24 de novembro de 2026</p>
+  <p class="yasal-tarih">Última atualização: 3 de dezembro de 2026</p>
 
   <div class="yasal-kutu">
     <p><strong>Em resumo:</strong> você pode usar o Kaktus <strong>sem criar conta</strong>. Nesse caso,
@@ -110,9 +110,18 @@
     <strong>Firebase Authentication</strong>. O Google pode tratar esses registros em servidores em
     diferentes países, <strong>incluindo os EUA</strong> (<a href="#transferencia">§11</a>).</li>
     <li>Pelo app, só <strong>você</strong> acessa os dados da sua conta: as regras do servidor só permitem
-    que eles sejam lidos e alterados por quem entrou nessa conta. O desenvolvedor, na condição de
-    administrador do servidor, só consulta seus dados quando necessário para atender a um pedido seu (como
-    exclusão ou correção) ou resolver um problema técnico. Todas as conexões são criptografadas (HTTPS).</li>
+    que eles sejam lidos e alterados por quem entrou nessa conta. O desenvolvedor pode ver um
+    <strong>resumo da sua conta</strong> em uma <strong>tela de administração</strong> que só ele acessa, com a
+    própria conta Google: nome, e-mail, forma de entrada, datas de criação da conta e do último acesso, plataforma,
+    nível, sequência, número de lições, palavras e diálogos concluídos, quantidade de Palavras pessoais, total de
+    XP e situação do Premium. Ele usa esses dados para responder a pedidos de suporte, presentear você com o
+    Premium, perceber abusos e entender como o app é usado para melhorá-lo. O histórico detalhado de respostas e o
+    conteúdo das suas Palavras pessoais não são consultados nessa tela. A tela lê esses dados do Firebase e da
+    RevenueCat por meio da Cloudflare (<a href="#transferencia">§11</a>); eles não ficam guardados no celular do
+    desenvolvedor e não são compartilhados com mais ninguém. Todas as conexões são criptografadas (HTTPS).</li>
+    <li>A tela de administração também mostra os totais de downloads, desinstalações e receita do app (números
+    gerais, não ligados a uma pessoa) e as <strong>avaliações públicas</strong> da App Store e do Google Play, com o
+    nome de autor exibido pela loja. Elas são lidas para melhorar o app.</li>
   </ul>
 
   <h3>Para que esses dados não são usados?</h3>
@@ -145,6 +154,8 @@
     <li><strong>Sem conta:</strong> o app para celular só se conecta à RevenueCat quando você abre a tela do Premium
     ou toca em "Restaurar". Nesse momento, envia um identificador anônimo gerado aleatoriamente, informações do
     aparelho e o IP, para consultar ofertas e preços. Antes disso, nada é enviado à RevenueCat.</li>
+    <li><strong>Premium de presente:</strong> o desenvolvedor pode dar o Premium a você por um período. Para
+    isso, só o seu identificador de usuário e a duração do presente são enviados à RevenueCat.</li>
     <li><strong>Para quê:</strong> somente para liberar o Premium, acompanhar renovação e cancelamento e
     permitir a opção "Restaurar". Não é usado para publicidade nem para criar perfil.</li>
     <li>Assinantes Premium não veem anúncios; por isso, o compartilhamento de dados de publicidade
@@ -300,6 +311,9 @@
     <tr><td>Identificador, nome, e-mail, como você entra</td><td>Criar e reconhecer a conta, mostrar seu perfil, evitar contas duplicadas e confirmar sua identidade em pedidos</td><td>Execução de contrato (Art. 7º, V)</td></tr>
     <tr><td>Progresso, Palavras pessoais, datas de entrada, plataforma, número de aparelho aleatório</td><td>Fazer backup, levar o progresso para outros aparelhos e calcular as revisões</td><td>Execução de contrato (Art. 7º, V)</td></tr>
     <tr><td>Identificador de usuário, registro de compra da loja, situação da assinatura</td><td>Liberar o Premium, acompanhar renovação e cancelamento, restaurar compras e encerrar o acesso ao Premium quando a conta é excluída (o cancelamento na App Store é feito por você)</td><td>Execução de contrato (Art. 7º, V) · Obrigação legal, para registros que a lei exija (Art. 7º, II)</td></tr>
+    <tr><td>Nome, e-mail, forma de entrada, datas da conta, plataforma, resumo do progresso e situação do Premium, vistos na tela de administração do desenvolvedor</td><td>Responder a pedidos de suporte</td><td>Legítimo interesse (Art. 7º, IX)</td></tr>
+    <tr><td>Identificador de usuário, resumo do progresso, situação do Premium e, se houver presente, sua duração</td><td>Presentear o Premium, perceber abusos e entender como o app é usado para melhorá-lo</td><td>Legítimo interesse (Art. 7º, IX)</td></tr>
+    <tr><td>Avaliação pública, nota e nome de autor exibidos pela App Store ou pelo Google Play</td><td>Ler opiniões e melhorar o app</td><td>Legítimo interesse (Art. 7º, IX), sobre dados tornados públicos por você (Art. 7º, §§ 4º e 7º)</td></tr>
     <tr><td>IP e informações do aparelho ao entrar na conta</td><td>Segurança da entrada e prevenção de abusos</td><td>Legítimo interesse (Art. 7º, IX)</td></tr>
     <tr><td>Identificador de publicidade (quando disponível), IP, informações do aparelho e do app</td><td>Exibir anúncios não personalizados, limitar a frequência, medir exibições e prevenir fraudes (só para quem usa a versão gratuita e permite anúncios)</td><td>Consentimento (Art. 7º, I), que você pode retirar a qualquer momento nas Configurações</td></tr>
     <tr><td>Identificador anônimo, IP e informações do aparelho enviados à RevenueCat sem conta, quando você abre a tela do Premium ou toca em "Restaurar"</td><td>Consultar ofertas e preços do Premium a seu pedido</td><td>Procedimentos preliminares a um contrato, a seu pedido (Art. 7º, V)</td></tr>
@@ -318,7 +332,7 @@
   <h2 id="transferencia">11. Quem trata os dados e transferência internacional</h2>
   <p>O app funciona com os prestadores abaixo. Nenhum deles trata esses dados só no Brasil e o controlador está na
   Turquia; por isso, seus dados são transferidos para fora do país. O desenvolvedor só acessa dados da conta a partir
-  da Turquia para atender a pedidos seus, dar suporte e resolver problemas técnicos ou de segurança. Parte desses
+  da Turquia para atender a pedidos seus, dar suporte, presentear o Premium, prevenir abusos e resolver problemas técnicos ou de segurança. Parte desses
   prestadores (como os serviços de anúncios) também trata alguns dados por conta própria, conforme suas
   políticas.</p>
   <div class="yasal-kaydir">
@@ -327,12 +341,12 @@
     <tr><td><strong>Google Firebase</strong> (Authentication + Cloud Firestore) — Google LLC / Google Ireland Ltd.</td><td>Entrada na conta, backup dos dados da conta, relatos de erro, registros sem identificação do teste Nível de vocabulário e respostas a "Como você conheceu o Kaktus?"</td><td>Firestore: Frankfurt (Alemanha). Registros de entrada: servidores do Google, incluindo os EUA</td></tr>
     <tr><td><strong>Entrar com a Apple</strong> — Apple Inc.</td><td>Entrar com a Conta Apple</td><td>Servidores da Apple</td></tr>
     <tr><td><strong>Entrar com o Google</strong> — Google LLC</td><td>Entrar com a Conta do Google</td><td>Servidores do Google</td></tr>
-    <tr><td><strong>RevenueCat</strong> — RevenueCat, Inc.</td><td>Verificação da assinatura Premium</td><td>EUA</td></tr>
+    <tr><td><strong>RevenueCat</strong> — RevenueCat, Inc.</td><td>Verificação da assinatura Premium; Premium de presente</td><td>EUA</td></tr>
     <tr><td><strong>App Store / Google Play</strong> — Apple Inc. / Google LLC</td><td>Pagamento do Premium</td><td>Servidores da Apple / do Google</td></tr>
     <tr><td><strong>Google AdMob</strong> — Google LLC / Google Ireland Ltd.</td><td>Exibição de anúncios (só para quem usa a versão gratuita)</td><td>Servidores do Google</td></tr>
     <tr><td><strong>Liftoff Monetize</strong> — Liftoff Mobile, Inc. (Vungle)</td><td>Exibição de anúncios pelo AdMob, fora do Brasil</td><td>Servidores da Liftoff, incluindo os EUA</td></tr>
     <tr><td><strong>Unity Ads</strong> — Unity Technologies</td><td>Exibição de anúncios pelo AdMob, fora do Brasil</td><td>Servidores da Unity, incluindo os EUA</td></tr>
-    <tr><td><strong>Cloudflare</strong> — Cloudflare, Inc.</td><td>Hospedagem de páginas web; cancelamento e reembolso da assinatura Android ao excluir a conta</td><td>Servidores da Cloudflare</td></tr>
+    <tr><td><strong>Cloudflare</strong> — Cloudflare, Inc.</td><td>Hospedagem de páginas web; cancelamento e reembolso da assinatura Android ao excluir a conta; tela de administração do desenvolvedor (exibição do resumo da conta ao desenvolvedor, Premium de presente)</td><td>Servidores da Cloudflare</td></tr>
   </table>
   </div>
   <p><strong>Com que base (LGPD, Art. 33):</strong> os dados guardados na União Europeia seguem a decisão
