@@ -37,7 +37,8 @@
 
   <div class="yasal-kutu">
     <p><strong>Kısaca:</strong> Kaktus'u <strong>hesap açmadan</strong> kullanabilirsin.
-    Hesap açmazsan ilerlemen yalnızca kendi telefonunda kalır, bize ulaşmaz.</p>
+    Hesap açmazsan ilerlemen yalnızca kendi telefonunda kalır. İzin verirsen bize yalnızca hangi derste
+    olduğun ve seviye testi cevapların, adın ve e-postan olmadan ulaşır.</p>
     <p>İstersen <strong>Apple ya da Google hesabınla giriş yapabilirsin.</strong> Giriş yaparsan
     e-posta adresin, adın ve öğrenme ilerlemen hesabına kaydedilir; böylece telefon değiştirsen de
     kaldığın yerden devam edersin. Bu veriler Google'ın Firebase hizmetinde, Almanya'daki
@@ -45,13 +46,14 @@
     <p>Mobil uygulama <strong>reklam gösterir</strong> (Google AdMob; reklamı Google ya da iş ortağı
     reklam ağları Liftoff ve Unity sunar). Reklam gösterilirken bu şirketler
     cihazının reklam kimliğini, IP adresini, cihaz ve uygulama bilgisini işler. Öğrenme verin,
-    e-postan ve hesap bilgilerin reklam amacıyla <strong>paylaşılmaz</strong>. Kullanımı ölçen kendi analitik aracımız yok, verini satmıyoruz.</p>
+    e-postan ve hesap bilgilerin reklam amacıyla <strong>paylaşılmaz</strong>. Verini satmıyoruz.</p>
     <p>Hesabını istediğin an uygulamanın içinden silebilirsin: <strong>Profil → Hesap → Hesabı sil</strong>.</p>
   </div>
 
   <h2 id="hesapsiz">1. Hesap açmadan kullanım</h2>
   <p>Giriş yapmadan kullanırken uygulama aşağıdaki bilgileri <strong>yalnızca telefonunun
-  (ya da tarayıcının) deposunda</strong> tutar. Bu veriler bize gönderilmez ve bizim erişimimiz yoktur.
+  (ya da tarayıcının) deposunda</strong> tutar. Bu veriler bize gönderilmez ve bizim erişimimiz yoktur;
+  tek istisna, izin verirsen gönderilen kimliksiz kayıtlardır (<a href="#ders-yeri">§5</a>).
   Telefonunun sistem yedeği açıksa yedekleme Google'ın ya da Apple'ın kurallarına göre yapılır.</p>
 
   <div class="yasal-kaydir">
@@ -75,9 +77,9 @@
   silinen ilerleme geri getirilemez.</p>
   <p>Hesap açmasan da bazı teknik veriler cihazından çıkar: reklam verileri (<a href="#reklamlar">§4</a>)
   ve fiyat ile teklif sorgusu için RevenueCat'e giden bilgiler (<a href="#premium">§3</a>). Hata
-  bildirimi yalnızca sen gönderirsen iletilir (<a href="#hata-bildirimi">§5</a>). Kelime Seviyem testini
-  bitirdiğinde cevapların kimliksiz olarak gönderilir; "Bizi nereden duydun?" sorusunda
-  seçtiğin cevap da kimliksiz iletilir (<a href="#seviye-testi">§5</a>).</p>
+  bildirimi yalnızca sen gönderirsen iletilir (<a href="#hata-bildirimi">§5</a>). Hangi derste
+  olduğun ve Kelime Seviyem testindeki cevapların yalnızca izin verirsen, kimliksiz olarak gönderilir; "Bizi nereden duydun?" sorusunda
+  seçtiğin cevap da kimliksiz iletilir (<a href="#ders-yeri">§5</a>).</p>
 
   <h2 id="hesap">2. Hesap açarsan (isteğe bağlı)</h2>
   <p>Hesap yalnızca mobil uygulamada (Android ve iPhone) açılabilir ve
@@ -215,14 +217,36 @@
     rica ederiz.</li>
   </ul>
 
-  <h3 id="seviye-testi">Kelime Seviyem testi</h3>
-  <p>Kelime Seviyem testini bitirdiğinde, sorulan kelimeler ve verdiğin cevaplar (hangi kelimeyi
+  <h3 id="ders-yeri">Hangi derste olduğun (yalnızca izin verirsen)</h3>
+  <p>Uygulama bir kez, ders ilerlemeni ve seviye testi cevaplarını dersleri geliştirmek için
+  kullanmamıza izin verip vermediğini sorar. "Hayır" dersen ikisi de gönderilmez ve soru tekrar çıkmaz. Kararını
+  <strong>Ayarlar → Öğrenme verilerini paylaş</strong> bölümünden istediğin an değiştirebilirsin;
+  kapattığında telefonunda gönderilmeyi bekleyen kayıtlar silinir.</p>
+  <ul>
+    <li><strong>Ne gönderiliyor:</strong> yolda ilerlediğinde geldiğin ders ve bir önceki yerin, bölüm ve
+    ders numarası, oraya nasıl geldiğin (ders bitirme, bölüm testi, atlama gibi), ders içeriğinin sürümü,
+    uygulama dili ve sürümü, platform ve gönderildiği gün.</li>
+    <li><strong>Ne gönderilmiyor:</strong> ad, e-posta, hesap/kullanıcı kimliği, cihaz kimliği, reklam
+    kimliği, puanın ve öğrendiğin kelimeler. Hangi ekranı açtığın ve ne kadar kaldığın ölçülmez.</li>
+    <li><strong>Ne için:</strong> hangi derslerde zorlanıldığını görüp dersleri iyileştirmek için. Reklam
+    için kullanılmaz, kaydı seninle eşleştirmeyiz.</li>
+    <li><strong>Nereye gidiyor:</strong> Google Firebase'de (Cloud Firestore, Frankfurt) ayrı bir bölüme;
+    yalnızca geliştirici okuyabilir. Google isteği karşılarken teknik olarak IP adresini görür; bu bilgi
+    kayda yazılmaz. Kayda saat yazmayız, ancak Google'ın sistemi her kaydın oluşturulduğu anı tutar.</li>
+    <li><strong>Silme:</strong> kayıtlarda kime ait oldukları yazmadığı için gönderilmiş bir kaydı sonradan
+    bulup silemeyiz.</li>
+  </ul>
+
+  <h3 id="seviye-testi">Kelime Seviyem testi (yalnızca izin verirsen)</h3>
+  <p>Yukarıdaki izni verdiysen Kelime Seviyem testini bitirdiğinde, sorulan kelimeler ve verdiğin cevaplar (hangi kelimeyi
   bildiğin ya da bilmediğin), test sonucun, uygulama dili ve sürümü, testi geliştirmek için
-  kimliksiz olarak saklanır. Bu kayıt seni ya da cihazını tanımlayan bir bilgi içermez.</p>
+  kimliksiz olarak saklanır. Bu kayıt seni ya da cihazını tanımlayan bir bilgi içermez. İznin
+  henüz sorulmadığı eski uygulama sürümlerinde bu kayıt test bitince kendiliğinden gönderilir; uygulamayı
+  güncellediğinde karar senindir.</p>
   <ul>
     <li><strong>Ne gönderiliyor:</strong> sorulan kelimeler ve seviyeleri, her birine verdiğin cevap
     (doğru, yanlış ya da "Bilmiyorum"), test sonucun, uygulama dili ve sürümü, platform ve testin
-    yapıldığı gün (saat yok).</li>
+    yapıldığı gün. Kayda saat yazmayız, ancak Google'ın sistemi kaydın oluşturulduğu anı tutar.</li>
     <li><strong>Ne gönderilmiyor:</strong> ad, e-posta, hesap/kullanıcı kimliği, cihaz kimliği,
     reklam kimliği ve ilerleme verin. Kaydı seninle eşleştirmeyiz. Yarıda bıraktığın test gönderilmez.</li>
     <li><strong>Hesabın varsa:</strong> son sonucun ve bir önceki sonucun, tarihleriyle birlikte, bu kayıttan ayrı
@@ -255,10 +279,12 @@
     <li><strong>Abonelik kayıtların</strong> RevenueCat'te, abonelik durumunu doğrulamak için
     gerektiği sürece tutulur; abonelik durdurulduktan sonra silinir (mevzuat gereği saklanması
     zorunlu kayıtlar hariç).</li>
-    <li><strong>Hesap açmadan kullanıyorsan</strong> ilerlemene erişimimiz yoktur. Cihazın dışında
-    yalnızca gönderdiğin hata bildirimleri, kimliksiz Kelime Seviyem test kayıtları, "Bizi nereden duydun?" cevabın ve RevenueCat'teki anonim kimlik kalır (<a href="#premium">§3</a>).</li>
+    <li><strong>Hesap açmadan kullanıyorsan</strong> telefonundaki ilerlemene erişimimiz yoktur. Cihazın dışında
+    yalnızca gönderdiğin hata bildirimleri, izin verdiysen kimliksiz ders yeri ve Kelime Seviyem test kayıtları, "Bizi nereden duydun?" cevabın ve RevenueCat'teki anonim kimlik kalır (<a href="#premium">§3</a>).</li>
     <li><strong>Hata bildirimleri</strong> kimseyle eşleşmez; kelime düzeltildikten sonra
     silinebilir.</li>
+    <li><strong>Ders yeri kayıtları</strong> kimseyle eşleşmez; dersleri iyileştirmek için gerektiği
+    sürece saklanır.</li>
     <li><strong>Kelime Seviyem test kayıtları</strong> kimseyle eşleşmez; testi geliştirmek için
     gerektiği sürece saklanır. <strong>"Bizi nereden duydun?" cevapları</strong> da kimseyle eşleşmez;
     uygulamanın nereden duyulduğunu anlamak için gerektiği sürece saklanır.</li>
@@ -308,7 +334,7 @@
   <div class="yasal-kaydir">
   <table>
     <tr><th>Hizmet</th><th>Ne için</th><th>Nerede</th></tr>
-    <tr><td><strong>Google Firebase</strong> (Authentication + Cloud Firestore) — Google LLC / Google Ireland Ltd.</td><td>Giriş, hesabındaki verilerin yedeği, gönderdiğin hata bildirimleri kimliksiz Kelime Seviyem test kayıtları ve "Bizi nereden duydun?" cevapları</td><td>Firestore: Frankfurt (Almanya). Giriş kayıtları: ABD dahil Google sunucuları</td></tr>
+    <tr><td><strong>Google Firebase</strong> (Authentication + Cloud Firestore) — Google LLC / Google Ireland Ltd.</td><td>Giriş, hesabındaki verilerin yedeği, gönderdiğin hata bildirimleri, izin verdiysen kimliksiz ders yeri ve Kelime Seviyem test kayıtları, "Bizi nereden duydun?" cevapları</td><td>Firestore: Frankfurt (Almanya). Giriş kayıtları: ABD dahil Google sunucuları</td></tr>
     <tr><td><strong>Apple ile giriş</strong> — Apple Inc.</td><td>Apple hesabınla giriş</td><td>Apple sunucuları</td></tr>
     <tr><td><strong>Google ile giriş</strong> — Google LLC</td><td>Google hesabınla giriş</td><td>Google sunucuları</td></tr>
     <tr><td><strong>RevenueCat</strong> — RevenueCat, Inc.</td><td>Premium aboneliğin doğrulanması; hediye Premium</td><td>ABD</td></tr>
@@ -324,7 +350,8 @@
 
   <h2 id="olmayanlar">10. Yapmadıklarımız</h2>
   <ul>
-    <li><strong>Kendi analitik aracımız yok.</strong> Hangi ekranı açtığın, ne kadar kaldığın ölçülmez.
+    <li><strong>Ekran ve süre ölçmüyoruz.</strong> Hangi ekranı açtığın, ne kadar kaldığın ölçülmez.
+    Yalnızca izin verirsen hangi derste olduğun kimliksiz olarak kaydedilir (<a href="#ders-yeri">§5</a>).
     Reklam hizmetleri yalnızca <a href="#reklamlar">§4</a>'te anlatılan verileri işler.</li>
     <li><strong>Takip çerezi yok.</strong></li>
     <li><strong>Uygulama konum, kamera, mikrofon, rehber ve fotoğraf izni istemez.</strong></li>

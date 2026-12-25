@@ -32,7 +32,8 @@
 
   <div class="yasal-kutu">
     <p><strong>Em resumo:</strong> você pode usar o Kaktus <strong>sem criar conta</strong>. Nesse caso,
-    seu progresso fica só no seu celular e não chega até nós.</p>
+    seu progresso fica só no seu celular. Se você permitir, recebemos apenas em que lição você está e suas
+    respostas do teste de nível, sem seu nome nem e-mail.</p>
     <p>Se quiser, você pode <strong>entrar com sua Conta Apple ou Conta do Google</strong>. Ao entrar, seu
     e-mail, seu nome e seu progresso ficam salvos na sua conta, para você continuar de onde parou mesmo
     se trocar de celular. Esses dados ficam no Firebase, do Google, em servidores em Frankfurt (Alemanha).
@@ -40,7 +41,7 @@
     <p>O app para celular <strong>mostra anúncios não personalizados</strong>. No Brasil, os anúncios vêm
     apenas do Google, que trata dados técnicos, como o identificador de publicidade, o IP e informações do
     aparelho. Seu e-mail, sua conta e seus dados de estudo <strong>não são compartilhados</strong> com fins de
-    publicidade. Não usamos ferramentas próprias de análise de uso e não vendemos seus dados.</p>
+    publicidade. Não vendemos seus dados.</p>
     <p>Você pode excluir sua conta quando quiser, dentro do app: <strong>Perfil → Conta → Excluir conta</strong>.</p>
   </div>
 
@@ -78,9 +79,9 @@
   redefinida se você escolher. Sem conta, não temos nenhuma cópia: o que foi apagado não pode ser recuperado.</p>
   <p>Mesmo sem conta, alguns dados técnicos podem sair do aparelho: os dos anúncios, se você os permitir
   (<a href="#anuncios">§5</a>), e, se você abrir a tela do Premium ou tocar em "Restaurar", os da consulta de ofertas à RevenueCat (<a href="#premium">§4</a>).
-  Relatos de erro só são enviados se você os fizer (<a href="#relato-de-erro">§6</a>). Quando você termina o teste
-  Nível de vocabulário, suas respostas são enviadas sem identificação, assim como a opção
-  que você escolher em "Como você conheceu o Kaktus?" (<a href="#teste-de-nivel">§6</a>).</p>
+  Relatos de erro só são enviados se você os fizer (<a href="#relato-de-erro">§6</a>). A lição em que você está
+  e suas respostas do teste Nível de vocabulário só são enviadas se você permitir, sem identificação. A opção
+  que você escolher em "Como você conheceu o Kaktus?" também é enviada sem identificação (<a href="#licao-atual">§6</a>).</p>
 
   <h2 id="conta">3. Se você criar uma conta (opcional)</h2>
   <p>A conta só pode ser criada no app para celular (Android e iPhone), com sua
@@ -220,14 +221,37 @@
     <li>O relato é usado apenas para corrigir o conteúdo. Pedimos que você não escreva dados pessoais na observação.</li>
   </ul>
 
-  <h3 id="teste-de-nivel">Teste Nível de vocabulário</h3>
-  <p>Quando você termina o teste Nível de vocabulário, as palavras perguntadas e as suas respostas (quais palavras
+  <h3 id="licao-atual">Em que lição você está (só com a sua permissão)</h3>
+  <p>O app pergunta uma única vez se você permite que a gente use seu progresso nas lições e suas respostas do
+  teste de nível para melhorar as lições. Se você responder "Não", nada disso é enviado e a pergunta não aparece de novo. Você pode mudar
+  de ideia quando quiser em <strong>Configurações → Compartilhar dados de estudo</strong>; ao desativar, os registros
+  que ainda aguardavam envio no celular são apagados.</p>
+  <ul>
+    <li><strong>O que é enviado:</strong> quando você avança, a lição a que chegou e o ponto anterior, o número da
+    unidade e da lição, como você chegou ali (terminando a lição, pelo teste da unidade ou pulando, por exemplo), a
+    versão do conteúdo, o idioma e a versão do app, a plataforma e o dia do envio.</li>
+    <li><strong>O que não é enviado:</strong> nome, e-mail, identificador de conta ou de usuário, identificador do
+    aparelho, identificador de publicidade, sua pontuação e as palavras que você aprendeu. Não medimos quais telas
+    você abre nem quanto tempo fica nelas.</li>
+    <li><strong>Para quê:</strong> para ver em quais lições as pessoas têm dificuldade e melhorá-las. Não é usado
+    para publicidade e não associamos o registro a você.</li>
+    <li><strong>Para onde vai:</strong> para uma área separada no Google Firebase (Cloud Firestore, Frankfurt), que só
+    o desenvolvedor pode ler. Ao receber o envio, o Google vê tecnicamente o IP, mas essa informação não é gravada no
+    registro. Não gravamos o horário, mas o sistema do Google guarda o momento em que cada registro foi criado.</li>
+    <li><strong>Exclusão:</strong> como o registro não diz de quem é, não conseguimos localizar e apagar depois um
+    registro já enviado.</li>
+  </ul>
+
+  <h3 id="teste-de-nivel">Teste Nível de vocabulário (só com a sua permissão)</h3>
+  <p>Se você deu a permissão acima, quando você termina o teste Nível de vocabulário, as palavras perguntadas e as suas respostas (quais palavras
   você sabia ou não), o seu resultado, o idioma e a versão do app são guardados sem identificação, para melhorar
-  o teste. Esse registro não contém nenhuma informação que identifique você ou o seu aparelho.</p>
+  o teste. Esse registro não contém nenhuma informação que identifique você ou o seu aparelho. Nas
+  versões antigas do app, que ainda não pedem essa permissão, o registro é enviado automaticamente ao fim do teste;
+  depois de atualizar o app, a decisão é sua.</p>
   <ul>
     <li><strong>O que é enviado:</strong> as palavras perguntadas e o nível de cada uma, a sua resposta a cada
     pergunta (certa, errada ou "Não sei"), o seu resultado, o idioma e a versão do app, a plataforma e o dia do
-    teste (sem horário).</li>
+    teste. Não gravamos o horário, mas o sistema do Google guarda o momento em que o registro foi criado.</li>
     <li><strong>O que não é enviado:</strong> nome, e-mail, identificador de conta ou de usuário,
     identificador do aparelho, identificador de publicidade e seu progresso. Não associamos o registro a você.
     Um teste deixado pela metade não é enviado.</li>
@@ -260,11 +284,13 @@
     fornecedor são removidas em até aproximadamente 180 dias, segundo os prazos de exclusão dele.</li>
     <li><strong>Registros de assinatura:</strong> ficam na RevenueCat pelo tempo necessário para verificar
     a assinatura e são apagados depois que ela é encerrada, exceto registros que a lei obrigue a guardar.</li>
-    <li><strong>Uso sem conta:</strong> não temos acesso ao seu progresso. Fora do aparelho ficam apenas os relatos de
-    erro que você enviar, os registros sem identificação do teste Nível de vocabulário, a sua resposta a "Como você conheceu o Kaktus?" e, se você abriu a tela do Premium ou tocou em "Restaurar", o identificador anônimo na
+    <li><strong>Uso sem conta:</strong> não temos acesso ao progresso salvo no seu celular. Fora do aparelho ficam apenas os relatos de
+    erro que você enviar, os registros sem identificação da lição em que você está e do teste Nível de vocabulário (se você permitiu), a sua resposta a "Como você conheceu o Kaktus?" e, se você abriu a tela do Premium ou tocou em "Restaurar", o identificador anônimo na
     RevenueCat (<a href="#premium">§4</a>).</li>
     <li><strong>Relatos de erro:</strong> não são associados a ninguém e são excluídos depois que a
     palavra é corrigida ou quando deixam de ser necessários para corrigir o conteúdo.</li>
+    <li><strong>Registros da lição em que você está:</strong> não são associados a ninguém e são guardados
+    enquanto forem necessários para melhorar as lições.</li>
     <li><strong>Registros do teste Nível de vocabulário:</strong> não são associados a ninguém e são guardados
     enquanto forem necessários para melhorar o teste.</li>
     <li><strong>Respostas a "Como você conheceu o Kaktus?":</strong> não são associadas a ninguém e são guardadas
@@ -320,12 +346,13 @@
     <tr><td>Identificador de publicidade (quando disponível), IP, informações do aparelho e do app</td><td>Exibir anúncios não personalizados, limitar a frequência, medir exibições e prevenir fraudes (só para quem usa a versão gratuita e permite anúncios)</td><td>Consentimento (Art. 7º, I), que você pode retirar a qualquer momento nas Configurações</td></tr>
     <tr><td>Identificador anônimo, IP e informações do aparelho enviados à RevenueCat sem conta, quando você abre a tela do Premium ou toca em "Restaurar"</td><td>Consultar ofertas e preços do Premium a seu pedido</td><td>Procedimentos preliminares a um contrato, a seu pedido (Art. 7º, V)</td></tr>
     <tr><td>Relato de erro, sem identificação, e o IP visto tecnicamente pelo Google no envio</td><td>Corrigir o conteúdo</td><td>Legítimo interesse (Art. 7º, IX)</td></tr>
-    <tr><td>Respostas do teste Nível de vocabulário, sem identificação, e o IP visto tecnicamente pelo Google no envio</td><td>Melhorar o teste</td><td>Legítimo interesse (Art. 7º, IX)</td></tr>
+    <tr><td>Lição em que você está, sem identificação, e o IP visto tecnicamente pelo Google no envio</td><td>Melhorar as lições</td><td>Consentimento (Art. 7º, I), que você pode retirar a qualquer momento nas Configurações</td></tr>
+    <tr><td>Respostas do teste Nível de vocabulário, sem identificação, e o IP visto tecnicamente pelo Google no envio</td><td>Melhorar o teste</td><td>Consentimento (Art. 7º, I), que você pode retirar a qualquer momento nas Configurações</td></tr>
     <tr><td>Resposta a "Como você conheceu o Kaktus?", sem identificação, e o IP visto tecnicamente pelo Google no envio</td><td>Entender como as pessoas conhecem o app</td><td>Legítimo interesse (Art. 7º, IX)</td></tr>
   </table>
   </div>
-  <p>Você pode se opor ao tratamento baseado em legítimo interesse. Para retirar a permissão de anúncios, use as
-  Configurações do app (<a href="#anuncios">§5</a>); para outros pedidos, escreva para o
+  <p>Você pode se opor ao tratamento baseado em legítimo interesse. Para retirar a permissão de anúncios (<a href="#anuncios">§5</a>)
+  ou a de dados de estudo (<a href="#licao-atual">§6</a>), use as Configurações do app; para outros pedidos, escreva para o
   <a href="#controlador">canal do titular</a>. Os anúncios são a forma de manter o app gratuito; para não vê-los, é
   possível assinar o Premium.</p>
   <p>Não tomamos decisões sobre você de forma exclusivamente automatizada com efeito jurídico ou
@@ -340,7 +367,7 @@
   <div class="yasal-kaydir">
   <table>
     <tr><th>Serviço</th><th>Para quê</th><th>Onde</th></tr>
-    <tr><td><strong>Google Firebase</strong> (Authentication + Cloud Firestore) — Google LLC / Google Ireland Ltd.</td><td>Entrada na conta, backup dos dados da conta, relatos de erro, registros sem identificação do teste Nível de vocabulário e respostas a "Como você conheceu o Kaktus?"</td><td>Firestore: Frankfurt (Alemanha). Registros de entrada: servidores do Google, incluindo os EUA</td></tr>
+    <tr><td><strong>Google Firebase</strong> (Authentication + Cloud Firestore) — Google LLC / Google Ireland Ltd.</td><td>Entrada na conta, backup dos dados da conta, relatos de erro, registros sem identificação da lição em que você está e do teste Nível de vocabulário (se você permitir) e respostas a "Como você conheceu o Kaktus?"</td><td>Firestore: Frankfurt (Alemanha). Registros de entrada: servidores do Google, incluindo os EUA</td></tr>
     <tr><td><strong>Entrar com a Apple</strong> — Apple Inc.</td><td>Entrar com a Conta Apple</td><td>Servidores da Apple</td></tr>
     <tr><td><strong>Entrar com o Google</strong> — Google LLC</td><td>Entrar com a Conta do Google</td><td>Servidores do Google</td></tr>
     <tr><td><strong>RevenueCat</strong> — RevenueCat, Inc.</td><td>Verificação da assinatura Premium; Premium de presente</td><td>EUA</td></tr>
@@ -383,7 +410,7 @@
 
   <h2 id="fora">13. O que não fazemos</h2>
   <ul>
-    <li><strong>Sem ferramentas próprias de análise.</strong> Não medimos quais telas você abre nem quanto tempo fica nelas. Os serviços de anúncios tratam apenas o que está descrito no <a href="#anuncios">§5</a>.</li>
+    <li><strong>Não medimos telas nem tempo de uso.</strong> Não registramos quais telas você abre nem quanto tempo fica nelas. Só com a sua permissão registramos, sem identificação, em que lição você está (<a href="#licao-atual">§6</a>). Os serviços de anúncios tratam apenas o que está descrito no <a href="#anuncios">§5</a>.</li>
     <li><strong>Sem cookies de rastreamento.</strong></li>
     <li><strong>O app não pede permissão de localização, câmera, microfone, contatos e fotos.</strong></li>
     <li><strong>Sem notificações enviadas por servidor (push).</strong></li>

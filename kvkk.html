@@ -33,7 +33,7 @@
 
 
   <h1>KVKK Aydınlatma Metni</h1>
-  <p class="yasal-tarih">6698 sayılı Kişisel Verilerin Korunması Kanunu kapsamında · Son güncelleme: 22 Aralık 2026</p>
+  <p class="yasal-tarih">6698 sayılı Kişisel Verilerin Korunması Kanunu kapsamında · Son güncelleme: 24 Aralık 2026</p>
 
   <div class="yasal-kutu">
     <p><strong>Özet:</strong> Kaktus'u hesap açmadan kullanırsan öğrenme verin bize gönderilmez;
@@ -119,10 +119,16 @@
       <td>Meşru menfaat (f)</td>
     </tr>
     <tr>
+      <td>Diğer (ders yeri)</td>
+      <td>İzin verirsen: geldiğin ders ve bir önceki yerin, bölüm ve ders numarası, oraya nasıl geldiğin, içerik sürümü, uygulama dili ve sürümü, platform, gün — kimlik bilgisi olmadan</td>
+      <td>Derslerin iyileştirilmesi</td>
+      <td>Açık rıza (m. 5/1); Ayarlar'dan geri alınabilir</td>
+    </tr>
+    <tr>
       <td>Diğer (Kelime Seviyem testi)</td>
-      <td>Biten testte sorulan kelimeler, verdiğin cevaplar, test sonucu, uygulama dili ve sürümü, platform, gün — kimlik bilgisi olmadan</td>
+      <td>İzin verirsen: biten testte sorulan kelimeler, verdiğin cevaplar, test sonucu, uygulama dili ve sürümü, platform, gün — kimlik bilgisi olmadan</td>
       <td>Testin geliştirilmesi</td>
-      <td>Meşru menfaat (f)</td>
+      <td>Açık rıza (m. 5/1); Ayarlar'dan geri alınabilir</td>
     </tr>
     <tr>
       <td>Diğer ("Bizi nereden duydun?")</td>
@@ -134,8 +140,8 @@
   </div>
 
   <p><strong>Hesap açmadan kullanım:</strong> giriş yapmazsan yukarıdaki kimlik, iletişim ve
-  öğrenme verileri işlenmez; öğrenme ilerlemen bize gönderilmez, cihazının yerel deposunda kalır.
-  Reklam verileri, RevenueCat'e giden anonim kimlik, gönderirsen hata bildirimi ve bitirdiğin Kelime Seviyem testinin ve "Bizi nereden duydun?" cevabının kimliksiz kaydı yine işlenir.
+  öğrenme verileri işlenmez; öğrenme ilerlemen cihazının yerel deposunda kalır.
+  Reklam verileri, RevenueCat'e giden anonim kimlik, gönderirsen hata bildirimi ve "Bizi nereden duydun?" cevabının kimliksiz kaydı, izin verirsen de ders yerinin ve bitirdiğin Kelime Seviyem testinin kimliksiz kaydı yine işlenir.
   Ayrıntı için <a href="gizlilik.html">Gizlilik Politikası</a>.</p>
   <p><strong>Bildirimler</strong> cihazında üretilir; bildirim belirteci (push token)
   oluşturulmaz ve aktarılmaz.</p>
@@ -156,7 +162,7 @@
   <table>
     <tr><th>Alıcı</th><th>Aktarılan veri</th><th>Amaç</th><th>Verinin işlendiği yer</th></tr>
     <tr><td>Google LLC / Google Ireland Ltd. — Firebase Authentication</td><td>Kullanıcı kimliği, e-posta, ad, giriş yöntemi, IP adresi</td><td>Giriş ve hesap yönetimi</td><td>ABD dahil Google sunucuları</td></tr>
-    <tr><td>Google LLC / Google Ireland Ltd. — Cloud Firestore</td><td>Öğrenme ilerlemesi, Kelimelerim listesi, profil adı, cihaz numarası; kimlik içermeyen hata bildirimleri, Kelime Seviyem test kayıtları ve "Bizi nereden duydun?" cevapları</td><td>İlerlemenin yedeklenmesi ve taşınması; içerik düzeltme; testin geliştirilmesi; uygulamanın nereden duyulduğunun anlaşılması</td><td>Frankfurt, Almanya (europe-west3)</td></tr>
+    <tr><td>Google LLC / Google Ireland Ltd. — Cloud Firestore</td><td>Öğrenme ilerlemesi, Kelimelerim listesi, profil adı, cihaz numarası; kimlik içermeyen hata bildirimleri ve "Bizi nereden duydun?" cevapları, izin verirsen ders yeri ve Kelime Seviyem test kayıtları</td><td>İlerlemenin yedeklenmesi ve taşınması; içerik düzeltme; derslerin ve testin geliştirilmesi; uygulamanın nereden duyulduğunun anlaşılması</td><td>Frankfurt, Almanya (europe-west3)</td></tr>
     <tr><td>Apple Inc. — Apple ile giriş</td><td>Giriş sırasında Apple'ın doğruladığı kimlik ve e-posta</td><td>Giriş, hesap silmede Apple bağlantısının kaldırılması</td><td>Apple sunucuları</td></tr>
     <tr><td>RevenueCat, Inc.</td><td>Kullanıcı kimliği (hesap yoksa anonim kimlik), satın alma kaydı, cihaz/işletim sistemi bilgisi, IP adresi</td><td>Premium aboneliğin doğrulanması; fiyat ve tekliflerin gösterilmesi; hediye Premium tanımlanması</td><td>ABD</td></tr>
     <tr><td>Apple Inc. / Google LLC — App Store, Google Play</td><td>Satın alma işlemi (ödemeyi mağaza alır)</td><td>Ödeme, iptal ve iade</td><td>Apple / Google sunucuları</td></tr>
@@ -183,6 +189,8 @@
   <ul>
     <li>Hesap verilerin hesabın açık olduğu sürece saklanır. Silindikten sonra sağlayıcının
     teknik yedeklerinde kalan kopyalar, onun silme süreleri içinde kalkar.</li>
+    <li>Kimlik içermeyen kayıtlar (hata bildirimi, ders yeri, seviye testi, "Bizi nereden duydun?") amaç için
+    gerektiği sürece saklanır. Kime ait oldukları yazmadığı için tek bir kişinin kaydı bulunup silinemez.</li>
     <li>Hesabını uygulama içinden (<strong>Profil → Hesap → Hesabı sil</strong>) sildiğinde
     hesap verilerin ve telefonundaki ilerlemen silinir. E-postayla ya da
     <a href="hesap-sil.html">hesap silme sayfası</a> üzerinden gelen talepler en geç
